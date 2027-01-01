@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "id.karyasantri.pegon",
-        "sha256_cert_fingerprints": ["50:65:0B:3C:38:AF:AF:F2:6C:3E:01:FB:D0:A4:C2:7D:C3:7A:1F:99:FF:7C:A9:6D:7F:DE:1C:7D:F8:33:18:BD"]
-      }
-    }]
